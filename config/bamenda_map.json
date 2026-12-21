@@ -1,0 +1,208 @@
+{
+  "_note": "Simplified, illustrative model of Bamenda's road network. Weights are estimated travel minutes for a fire truck including typical traffic (busy central roads are slow), not surveyed data.",
+  "station": "fire_station",
+  "nodes": {
+    "fire_station": {
+      "label": "Fire Station",
+      "x": 500,
+      "y": 380
+    },
+    "commercial_avenue": {
+      "label": "Commercial Avenue",
+      "x": 540,
+      "y": 300
+    },
+    "city_chemist": {
+      "label": "City Chemist R/About",
+      "x": 420,
+      "y": 280
+    },
+    "hospital_roundabout": {
+      "label": "Hospital Roundabout",
+      "x": 640,
+      "y": 360
+    },
+    "food_market": {
+      "label": "Food Market",
+      "x": 600,
+      "y": 220
+    },
+    "old_town": {
+      "label": "Old Town",
+      "x": 470,
+      "y": 470
+    },
+    "ntamulung": {
+      "label": "Ntamulung",
+      "x": 360,
+      "y": 430
+    },
+    "up_station": {
+      "label": "Up Station",
+      "x": 560,
+      "y": 560
+    },
+    "foncha_junction": {
+      "label": "Foncha Junction",
+      "x": 300,
+      "y": 300
+    },
+    "ntarikon": {
+      "label": "Ntarikon",
+      "x": 220,
+      "y": 220
+    },
+    "mankon": {
+      "label": "Mankon",
+      "x": 330,
+      "y": 180
+    },
+    "musang": {
+      "label": "Musang",
+      "x": 160,
+      "y": 340
+    },
+    "cow_street": {
+      "label": "Cow Street",
+      "x": 520,
+      "y": 140
+    },
+    "nkwen": {
+      "label": "Nkwen",
+      "x": 760,
+      "y": 200
+    },
+    "mile_4": {
+      "label": "Mile 4 Nkwen",
+      "x": 860,
+      "y": 130
+    }
+  },
+  "roads": [
+    [
+      "fire_station",
+      "commercial_avenue",
+      3
+    ],
+    [
+      "fire_station",
+      "old_town",
+      3
+    ],
+    [
+      "fire_station",
+      "hospital_roundabout",
+      9
+    ],
+    [
+      "fire_station",
+      "city_chemist",
+      11
+    ],
+    [
+      "commercial_avenue",
+      "city_chemist",
+      3
+    ],
+    [
+      "commercial_avenue",
+      "food_market",
+      4
+    ],
+    [
+      "commercial_avenue",
+      "hospital_roundabout",
+      4
+    ],
+    [
+      "city_chemist",
+      "foncha_junction",
+      4
+    ],
+    [
+      "city_chemist",
+      "mankon",
+      12
+    ],
+    [
+      "food_market",
+      "cow_street",
+      3
+    ],
+    [
+      "food_market",
+      "nkwen",
+      5
+    ],
+    [
+      "cow_street",
+      "mankon",
+      6
+    ],
+    [
+      "hospital_roundabout",
+      "nkwen",
+      12
+    ],
+    [
+      "hospital_roundabout",
+      "up_station",
+      7
+    ],
+    [
+      "nkwen",
+      "mile_4",
+      4
+    ],
+    [
+      "old_town",
+      "ntamulung",
+      3
+    ],
+    [
+      "old_town",
+      "up_station",
+      13
+    ],
+    [
+      "ntamulung",
+      "foncha_junction",
+      5
+    ],
+    [
+      "ntamulung",
+      "musang",
+      12
+    ],
+    [
+      "foncha_junction",
+      "ntarikon",
+      4
+    ],
+    [
+      "foncha_junction",
+      "musang",
+      5
+    ],
+    [
+      "mankon",
+      "ntarikon",
+      4
+    ],
+    [
+      "old_town",
+      "city_chemist",
+      6
+    ],
+    [
+      "cow_street",
+      "nkwen",
+      9
+    ],
+    [
+      "ntamulung",
+      "city_chemist",
+      4
+    ]
+  ]
+}

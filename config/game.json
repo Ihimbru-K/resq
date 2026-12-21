@@ -1,0 +1,12 @@
+{
+  "scoring": {
+    "round_won": 100,
+    "points_per_second_left": 5
+  },
+  "challenger": {
+    "candidates_per_round": 80,
+    "difficulty_step": 0.12,
+    "weight_traps": 0.5,
+    "weight_route_length": 0.5
+  }
+}
